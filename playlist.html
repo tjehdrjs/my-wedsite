@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>최애 앨범 소개</title>
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+list-style: none;
+color: white;
+}
+body {
+padding: 20px;
+background-color: white;
+color: rgb(0, 0, 0);
+margin-left: 600px;
+}
+.header {
+width: 50%;
+background: linear-gradient(135deg, #0A2635, #9FC5D9);
+border-radius: 10px;
+height: 1050px;
+}
+header {
+border-bottom: white solid 1px;
+padding: 10px;
+text-align: center;
+}
+.lyrics-section {
+padding: 10px;
+text-align: center;
+}
+/* 2. 가사 영역 꾸미기 */
+.lyrics-box {
+width: 600px;
+height: 100px;
+background: rgba(255, 255, 255, 0.2);
+border-radius: 12px;
+padding: 10px;
+}
+.highlight {
+width: 50%;
+margin-left: 150px;
+color: black;
+/* 핫핑크 */
+background: #F0E68C;
+padding: 5px;
+border-radius: 10px;
+}
+.info-section {
+margin: 10px;
+}
+/* 4. 표(table) 꾸미기 */
+#track-table {
+text-align: center;
+width: 100%;
+border-collapse: collapse;
+}
+th,
+td {
+border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+/* 5. 버튼 꾸미기 */
+.listen-btn {
+background: #F0E68C;
+color: black;
+border-radius: 10px;
+width: 150px;
+height: 40px;
+text-align: center;
+margin-top: 30px;
+margin-left: 250px;
+border: #F0E68C;
+}
+</style>
+</head>
+<body>
+<div class="header">
+<header id="album-header">
+<p class="artist-name">창모</p>
+<h1>정규 1집 'Boyhood'</h1>
+<p class="subtitle">소년에서 어른으로, 그 사이의 이야기</p>
+</header>
+<section class="lyrics-section">
+<img width="400px"
+src="https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/33/06/13/33061351-c7c0-605d-71e3-65456553b8c6/8809704410885_Cover.jpg/1200x1200bf-60.jpg444887iT2d6_JPEG/1580887444693.jpeg?type=w750"
+alt="">
+<h2>🎵 킬링 파트 가사</h2>
+<div class="lyrics-box">
+<p>어릴 적 꿈을 아직도 쫓고 있어</p>
+<p class="highlight">난 여전히 boyhood 속에 살아</p>
+<p>현실과 이상 그 사이를 헤매</p>
+</div>
+</section>
+<section class="info-section">
+<h2>✨ 입덕 포인트</h2>
+<ul id="charm-list">
+<li>자전적인 이야기로 풀어낸 현실적이고 솔직한 감성</li>
+<li>트렌디한 비트 위에 녹아든 창모만의 독보적인 멜로디</li>
+<li>성장과 청춘의 과정을 담은 깊이 있는 메시지</li>
+</ul>
+</section>
+<section class="track-section">
+<h2>🎧 추천 플레이리스트</h2>
+<table id="track-table">
+<thead>
+<tr>
+<th>Track</th>
+<th>곡명</th>
+<th>Play Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>METEOR</td>
+<td>3:17</td>
+</tr>
+<tr>
+<td>02</td>
+<td>빌었어</td>
+<td>3:42</td>
+</tr>
+<tr>
+<td>03</td>
+<td>더 위로</td>
+<td>3:22</td>
+</tbody>
+</table>
+</section>
+<footer id="album-footer">
+<button class="listen-btn">전곡 스밍하러 가기</button>
+</footer>
+</div>
+</body>
+</html>
